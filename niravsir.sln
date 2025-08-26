@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "niravsir", "niravsir\niravsir.csproj", "{515F1615-AE49-44A7-9C8D-C3B48EAB73DF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		array.cs = array.cs
+		Class1.cs = Class1.cs
+		constroctor.cs = constroctor.cs
+		demo = demo
+		demo.cs = demo.cs
+		Employee.cs = Employee.cs
+		jagged_arr.cs = jagged_arr.cs
+		new1.cs = new1.cs
+		oopex.cs = oopex.cs
+		propertyDemo.cs = propertyDemo.cs
+		sorted.cs = sorted.cs
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{515F1615-AE49-44A7-9C8D-C3B48EAB73DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{515F1615-AE49-44A7-9C8D-C3B48EAB73DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{515F1615-AE49-44A7-9C8D-C3B48EAB73DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{515F1615-AE49-44A7-9C8D-C3B48EAB73DF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9E27F7AB-4FC3-4DBF-8F38-6826E8B016BC}
+	EndGlobalSection
+EndGlobal
